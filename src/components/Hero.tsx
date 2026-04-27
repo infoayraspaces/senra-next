@@ -77,7 +77,7 @@ export default function Hero({ scrollRootRef }: HeroProps) {
         <p className="eyebrow hero-eyebrow">Eléctrica · Urbana · Colombiana</p>
         <h1 className="hero-title">PANTHER</h1>
         <p className="hero-sub">
-          La moto eléctrica hecha para Bogotá. Potente, silenciosa, y tuya desde $3.900.000 en preventa.
+          La bici moto eléctrica que Colombia estaba esperando. Potente, silenciosa, y tuya desde $3.900.000 en preventa.
         </p>
         <p className="hero-tagline">The future moves silently</p>
         <div className="hero-actions">
